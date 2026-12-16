@@ -63,4 +63,4 @@
 - 🏅 **Паспорт квалификации 1С (1С:Профессионал, платформа 8.3):** [Открыть](https://uc1.1c.ru/account/summary/?token=d6457e00caf7c6e91a09cae28b99d80a&ver=2&lang=ru)
 - ✉️ **Email:** cyberjonny90@yandex.ru
 - 📱 **Телефон:** `+7 927 978-66-63`
-- 📄 **Резюме на hh.ru:** [Открыть](https://saransk.hh.ru/resume/a43015a3ff109089160039ed1f7457584f7347)
+- 📄 **Резюме на hh.ru:** [Открыть](https://saransk.hh.ru/resume/1458fdc8ff1188a7e60039ed1f525841326e6e)
